@@ -4,14 +4,21 @@
       "team": "読売ジャイアンツ",
       "title": "シーズンシート",
       "link": "https://giants-seat.jp/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "横浜DeNA",
-      "title": "APP2026/12/1『星のパズルナイン’』サービス終了のご報告",
-      "link": "https://www.baystars.co.jp/news/2026/12/1201_04.php",
-      "published": "2026/12/1",
+      "title": "FANCLUB2026/12/2石田裕太郎選手、背番号「18」へ。直筆サイン入りグッズが当たるキャンペーンを実施！",
+      "link": "https://www.baystars.co.jp/news/2026/12/1202_02.php",
+      "published": "2026/12/2",
+      "summary": ""
+    },
+    {
+      "team": "ヤクルト",
+      "title": "NEW契約更改についてチーム2026.12.2",
+      "link": "https://www.yakult-swallows.co.jp/news/detail/32753",
+      "published": "2026.12.2",
       "summary": ""
     },
     {
@@ -23,79 +30,72 @@
     },
     {
       "team": "ヤクルト",
-      "title": "NEW通訳業務スタッフ募集のお知らせその他2026.12.1",
+      "title": "通訳業務スタッフ募集のお知らせその他2026.12.1",
       "link": "https://www.yakult-swallows.co.jp/news/detail/32762",
       "published": "2026.12.1",
       "summary": ""
     },
     {
-      "team": "ヤクルト",
-      "title": "NEW【お知らせ】東京ヤクルトスワローズベースボールアカデミー 2027 年度新年中幼児 募集開始！アカデミー2026.12.1",
-      "link": "https://www.yakult-swallows.co.jp/news/detail/32744",
-      "published": "2026.12.1",
+      "team": "ソフトバンク",
+      "title": "ニュース一覧を見る",
+      "link": "https://www.softbankhawks.co.jp/news/list/",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "ソフトバンク",
       "title": "ニュース一覧を見る",
       "link": "https://www.softbankhawks.co.jp/news/list/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "ソフトバンク",
       "title": "ニュース一覧を見る",
       "link": "https://www.softbankhawks.co.jp/news/list/",
-      "published": "2026-12-01",
-      "summary": ""
-    },
-    {
-      "team": "ソフトバンク",
-      "title": "ニュース一覧を見る",
-      "link": "https://www.softbankhawks.co.jp/news/list/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "ロッテ",
-      "title": "グッズ2026/12/1 (火)12/2(水)～6(日) M☆Splash!!直筆サイン&メッセージ色紙オークション開催",
-      "link": "https://www.marines.co.jp/news/detail/20261201-01.html",
-      "published": "2026/12/1 (火)",
+      "title": "地域振興その他2026/12/2 (水)社会貢献プロジェクトMARINES LINKS「パラ支援プロジェクト」 11月活動報告 球場ツアー",
+      "link": "https://www.marines.co.jp/news/detail/20261125-03.html",
+      "published": "2026/12/2 (水)",
       "summary": ""
     },
     {
       "team": "ロッテ",
-      "title": "グッズ2026/12/1 (火)12/2(水)～6(日) M☆Splash!!直筆サイン&メッセージ色紙オークション開催",
-      "link": "https://www.marines.co.jp/news/detail/20261201-01.html",
-      "published": "2026/12/1 (火)",
+      "title": "地域振興その他2026/12/2 (水)社会貢献プロジェクトMARINES LINKS「パラ支援プロジェクト」 11月活動報告 球場ツアー",
+      "link": "https://www.marines.co.jp/news/detail/20261125-03.html",
+      "published": "2026/12/2 (水)",
       "summary": ""
     },
     {
       "team": "西武",
       "title": "チーム・選手",
       "link": "https://www.seibulions.jp/team/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "楽天",
       "title": "チーム・選手",
       "link": "https://www.rakuteneagles.jp/team/?scid=oe_out_othEgl_000000_web_top_belt_menu",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "楽天",
       "title": "イベント情報",
       "link": "https://www.rakuteneagles.jp/event/?scid=oe_out_othEgl_000000_web_top_belt_menu",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "日本ハム",
       "title": "チーム・選手",
       "link": "https://www.fighters.co.jp/team/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
@@ -116,16 +116,16 @@
   "jleague": [
     {
       "team": "浦和レッズ",
-      "title": "2026.12.01REX CLUB12月ホームゲームシーズンチケットおよびREGULAR会員特典「フラッグキッズ」募集開始！",
-      "link": "https://www.urawa-reds.co.jp/clubinfo/9030393.html",
-      "published": "2026.12.01",
+      "title": "2026.12.02REX CLUB【REX CLUB】『REX POINTオンラインくじ』実施のお知らせ",
+      "link": "https://www.urawa-reds.co.jp/clubinfo/9030367.html",
+      "published": "2026.12.02",
       "summary": ""
     },
     {
       "team": "浦和レッズ",
-      "title": "2026.12.01REX CLUB12月ホームゲームシーズンチケットおよびREGULAR会員特典「フラッグキッズ」募集開始！",
-      "link": "https://www.urawa-reds.co.jp/clubinfo/9030393.html",
-      "published": "2026.12.01",
+      "title": "2026.12.02REX CLUB【REX CLUB】『REX POINTオンラインくじ』実施のお知らせ",
+      "link": "https://www.urawa-reds.co.jp/clubinfo/9030367.html",
+      "published": "2026.12.02",
       "summary": ""
     },
     {
@@ -137,87 +137,87 @@
     },
     {
       "team": "FC東京",
-      "title": "『2026/27 ハッピーバッグ』販売のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/344678/",
-      "published": "Tue, 01 Dec 2026 17:00:00 +0000",
-      "summary": "<p><img alt=\"\" class=\"aligncenter size-full wp-image-344752\" height=\"1080\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/uploads/2026/11/TOP.jpg?x64424\" width=\"1920\" /></p><p><span style=\"font-weigh"
+      "title": "【パーク府中】12/29(火)『第9回 エンジョイフットサル大会～のんびり編～』開催のお知らせ",
+      "link": "https://www.fctokyo.co.jp/news/details/344777/",
+      "published": "Wed, 02 Dec 2026 15:00:00 +0000",
+      "summary": "<p>この度、FC東京パーク府中にて『第9回 エンジョイフットサル大会～のんびり編～』を開催いたします。<br />試合はウォーミングアップ！？試合後のミニゲームで優勝したチームには『FC東京パーク府中オリジナルユニフォーム』をプレゼントいたします。<br />その他にもFC東京オフィシャルグッズをかけてじゃんけん大会も開催！！<br />年末のひととき、仲間と一緒に楽しくボールを蹴って過ごしまし"
     },
     {
       "team": "FC東京",
-      "title": "12月2日(水)、12月4日(金)新商品販売のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/344680/",
-      "published": "Tue, 01 Dec 2026 17:00:00 +0000",
-      "summary": "<p>12月2日(水)17:00、12月4日(金)14:30よりFC東京グッズの新商品を販売いたします。<br />ぜひお買い求めください。</p><h1>商品ラインナップ</h1><h2><strong>12月2日(水)17:00発売の新商品</strong></h2><h3><b>□</b>ウォッシャブルボディバッグ</h3><p><img alt=\"\" class=\"aligncenter "
+      "title": "12/4(金)川崎戦 東京ドロンパキッチン情報",
+      "link": "https://www.fctokyo.co.jp/news/details/344742/",
+      "published": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "summary": "<p>12月4日(金) 2026/27明治安田Ｊ１リーグ第18節 vs 川崎フロンターレ (18:30キックオフ/ＭＵＦＧスタジアム(国立競技場))の東京ドロンパキッチン情報をお知らせいたします。<br />東京ドロンパ店長おすすめのメニューをぜひお召し上がりください！<br />みなさまのご来場をお待ちしております。</p><h2>東京ドロンパキッチンとは</h2><p>FC東京のホームゲーム限"
     },
     {
       "team": "FC東京",
-      "title": "12/4(金)川崎戦 アトラクション情報",
-      "link": "https://www.fctokyo.co.jp/news/details/344734/",
-      "published": "Tue, 01 Dec 2026 16:00:00 +0000",
-      "summary": "<p>12月4日(金) 2026/27明治安田Ｊ１リーグ 第18節 vs 川崎フロンターレ(18:30キックオフ/ ＭＵＦＧスタジアム(国立競技場))のアトラクション情報をお知らせいたします。<br /><strong>◇川崎戦 飲食情報は</strong><a href=\"https://www.fctokyo.co.jp/news/details/343824/\"><strong>こちら</s"
+      "title": "2026年に実施した『京王電鉄株式会社』との連携施策について",
+      "link": "https://www.fctokyo.co.jp/news/details/344889/",
+      "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "summary": "<p><span style=\"font-weight: 400;\">FC東京は、包括連携協定およびオフィシャルパートナー契約を締結している京王電鉄株式会社と、2026年も様々な連携施策を行ってまいりました。<br /></span><span style=\"font-weight: 400;\">また本年は、協業しているイベントにてSROI（Social Return on Investment/"
     },
     {
       "team": "FC東京",
-      "title": "【OFFICIAL MEMBERSHIP限定】12/19(土)U-21 名古屋戦 イベント開催のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/344674/",
-      "published": "Tue, 01 Dec 2026 15:00:00 +0000",
-      "summary": "<p><span style=\"font-weight: 400;\">12月19日(土) </span><span style=\"font-weight: 400;\">2026/27 U-21Ｊリーグ</span><span style=\"font-weight: 400;\">交流戦ラウンド</span> <span style=\"font-weight: 400;\">第6節 </span><sp"
+      "title": "12/4(金)川崎戦 東京都『断熱窓リフォーム』普及啓発活動への協力について",
+      "link": "https://www.fctokyo.co.jp/news/details/344738/",
+      "published": "Wed, 02 Dec 2026 11:00:00 +0000",
+      "summary": "<p><span style=\"font-weight: 400;\">12月4日(金)2026/27明治安田J1リーグ 第18節 vs 川崎フロンターレ(18:30キックオフ/ ＭＵＦＧスタジアム(国立競技場)）において、東京都と連携し『断熱窓リフォーム』のPRを実施いたします。<img alt=\"\" class=\"wp-image-344740 size-full alignleft\" heig"
     },
     {
       "team": "FC東京",
-      "title": "2026/27明治安田Ｊ１リーグ【OFFICIAL MEMBERSHIP限定】選手カード配布12月の実施について",
-      "link": "https://www.fctokyo.co.jp/news/details/344701/",
-      "published": "Tue, 01 Dec 2026 14:00:00 +0000",
-      "summary": "<p><img alt=\"\" class=\"aligncenter size-full wp-image-344704\" height=\"1080\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/uploads/2026/11/OMS_Dec_Banner.png?x64424\" width=\"1920\" /></p><p>OFFICIAL MEM"
+      "title": "【U-18・U-15】11/28(土)、11/29(日)の試合結果について",
+      "link": "https://www.fctokyo.co.jp/news/details/344810/",
+      "published": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "summary": "<p><span style=\"font-weight: 400;\">11月28日(土)、11月29日(日)に開催されたFC東京U-18、FC東京U-15深川、FC東京U-15むさしの公式戦の試合結果をお知らせいたします。</span></p><p><strong><span style=\"color: #0000ff; font-size: 125%;\">□U−18<br /></span><b"
     },
     {
       "team": "ガンバ大阪",
-      "title": "26.12.1［グッズ］［オンラインショップ］12/2（水）12:00より（ハーチモ）ぬいぐるみカチューシャやエンブレムがま口など新商品販売のお知らせ",
-      "link": "https://www.gamba-osaka.net/news/index/no/21394/c/0/year/2026/month/12/",
-      "published": "26.12.1［グッズ］",
+      "title": "26.12.2［チーム］［プレビュー］勝てばリーグステージ突破の可能性もある全北現代戦。敵地でガンバが試合巧者ぶりを見せつける",
+      "link": "https://www.gamba-osaka.net/news/index/no/21400/c/0/year/2026/month/12/",
+      "published": "26.12.2［チーム］",
       "summary": ""
     },
     {
       "team": "ヴィッセル神戸",
-      "title": "NEWS最新ニュース2026/11/30ヴィッセル神戸 業務委託（スクールコーチ）募集のお知らせスクール2026/11/302026年度『ヴィッセル神戸サッカースクール 中学生クラス（1月～3月）』参",
-      "link": "https://www.vissel-kobe.co.jp/news/article/27284.html",
-      "published": "2026/11/30",
+      "title": "NEWS最新ニュース2026/12/02ヴィッセル神戸少年少女サッカースクール《新規入校生限定！》「ご入会金半額キャンペーン」のお知らせスクール2026/11/30ヴィッセル神戸 業務委託（スクールコ",
+      "link": "https://www.vissel-kobe.co.jp/news/article/27260.html",
+      "published": "2026/12/02",
       "summary": ""
+    },
+    {
+      "team": "名古屋グランパス",
+      "title": "12/5（土）アウェイ 浦和レッズ戦 試合情報",
+      "link": "https://nagoya-grampus.jp/news/game/2026/1202-1125.php",
+      "published": "2026-12-02",
+      "summary": "12/5（土）アウェイ 浦和レッズ戦 試合情報。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "名古屋グランパス",
       "title": "2027/1/30（土）「2026/27 Ｊリーグ WINTER BREAK MATCH  ホットスタッフ名岐カップ」開催のお知らせ",
       "link": "https://nagoya-grampus.jp/news/pressrelease/2026/12012027130202627-winter-break-match.php",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": "2027/1/30（土）「2026/27 Ｊリーグ WINTER BREAK MATCH  ホットスタッフ名岐カップ」開催のお知らせ。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "名古屋グランパス",
       "title": "U-18八色 隼人選手、「U-16 日本代表 19th COPA UC 2026」メンバー選出について",
       "link": "https://nagoya-grampus.jp/news/pressrelease/2026/1201u-18-u-16-19th-copa-uc-2026.php",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": "U-18八色 隼人選手、「U-16 日本代表 19th COPA UC 2026」メンバー選出について。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "名古屋グランパス",
       "title": "Ｕ－２１ Ｊリーグ 交流戦ラウンド 第3節：清水vs名古屋｜試合結果",
       "link": "https://nagoya-grampus.jp/news/game/2026/1201-3vs.php",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": "Ｕ－２１ Ｊリーグ 交流戦ラウンド 第3節：清水vs名古屋｜試合結果。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "名古屋グランパス",
       "title": "素材の再活用を通じたサステナビリティの取り組みについて〜クラブで使用していた素材に、新たな価値を〜",
       "link": "https://nagoya-grampus.jp/news/hometown/2026/1201post-2866.php",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": "素材の再活用を通じたサステナビリティの取り組みについて〜クラブで使用していた素材に、新たな価値を〜。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
-    },
-    {
-      "team": "名古屋グランパス",
-      "title": "クラブグランパス「12月！バースデーキャンペーン」実施のお知らせ",
-      "link": "https://nagoya-grampus.jp/news/goods/2026/120112-33.php",
-      "published": "2026-12-01",
-      "summary": "クラブグランパス「12月！バースデーキャンペーン」実施のお知らせ。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "サンフレッチェ広島",
@@ -267,37 +267,37 @@
       "team": "名古屋ダイヤモンドドルフィンズ",
       "title": "2025/03/20ありがとうございます",
       "link": "https://www.dolphins.co.jp/2025/03/post_329.html",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "名古屋ダイヤモンドドルフィンズ",
       "title": "2025/03/20ありがとうございます",
       "link": "https://www.dolphins.co.jp/2025/03/post_329.html",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "広島ドラゴンフライズ",
       "title": "トップパートナー",
       "link": "https://www.nova.co.jp/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "広島ドラゴンフライズ",
       "title": "ダイヤモンドパートナー",
       "link": "https://www.itto.jp/company/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     },
     {
       "team": "広島ドラゴンフライズ",
       "title": "プラチナパートナー",
       "link": "https://jakyosai-hiroshima.jp/",
-      "published": "2026-12-01",
+      "published": "2026-12-02",
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-01T20:18:37.472167"
+  "updated_at": "2026-12-02T06:44:20.127630"
 }
