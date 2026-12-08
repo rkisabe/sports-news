@@ -16,6 +16,13 @@
     },
     {
       "team": "ヤクルト",
+      "title": "NEW契約更改についてチーム2026.12.8",
+      "link": "https://www.yakult-swallows.co.jp/news/detail/32765",
+      "published": "2026.12.8",
+      "summary": ""
+    },
+    {
+      "team": "ヤクルト",
       "title": "NEW球団アドバイザー就任についてチーム2026.12.8",
       "link": "https://www.yakult-swallows.co.jp/news/detail/32780",
       "published": "2026.12.8",
@@ -26,13 +33,6 @@
       "title": "NEW（株）ヤクルト本社株主優待によるSwallows CREW 2027ご入会制度のご案内CREW2026.12.8",
       "link": "https://www.yakult-swallows.co.jp/news/detail/32774",
       "published": "2026.12.8",
-      "summary": ""
-    },
-    {
-      "team": "ヤクルト",
-      "title": "NEW新外国人選手の獲得についてチーム2026.12.7",
-      "link": "https://www.yakult-swallows.co.jp/news/detail/32777",
-      "published": "2026.12.7",
       "summary": ""
     },
     {
@@ -100,15 +100,15 @@
     },
     {
       "team": "オリックス",
-      "title": "チーム2026/12/08 (火)育成選手契約締結のお知らせ",
-      "link": "https://www.buffaloes.co.jp/news/detail/20260a120803.html",
+      "title": "BPB DX2026/12/08 (火)【BPB DX】動画『WEIGHT TRAINING～高知での選手達に密着～』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/20260a120805.html",
       "published": "2026/12/08 (火)",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "チーム2026/12/08 (火)育成選手契約締結のお知らせ",
-      "link": "https://www.buffaloes.co.jp/news/detail/20260a120803.html",
+      "title": "BPB DX2026/12/08 (火)【BPB DX】動画『WEIGHT TRAINING～高知での選手達に密着～』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/20260a120805.html",
       "published": "2026/12/08 (火)",
       "summary": ""
     }
@@ -116,15 +116,15 @@
   "jleague": [
     {
       "team": "浦和レッズ",
-      "title": "2026.12.08クラブSport Positive Leagues初のランキングにて浦和レッズが6位に入賞",
-      "link": "https://www.urawa-reds.co.jp/clubinfo/9030494.html",
+      "title": "2026.12.08チームPICK UP PLAYER｜林 幸多郎",
+      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030519.html",
       "published": "2026.12.08",
       "summary": ""
     },
     {
       "team": "浦和レッズ",
-      "title": "2026.12.08クラブSport Positive Leagues初のランキングにて浦和レッズが6位に入賞",
-      "link": "https://www.urawa-reds.co.jp/clubinfo/9030494.html",
+      "title": "2026.12.08チームPICK UP PLAYER｜林 幸多郎",
+      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030519.html",
       "published": "2026.12.08",
       "summary": ""
     },
@@ -134,6 +134,13 @@
       "link": "https://www.so-net.ne.jp/",
       "published": "2020.03.26(木)",
       "summary": ""
+    },
+    {
+      "team": "FC東京",
+      "title": "アウターアパレル3商品の追加予約販売のお知らせ",
+      "link": "https://www.fctokyo.co.jp/news/details/345100/",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "summary": "<p>12月9日(水)17:00より、冬の観戦や普段使いに活躍するアウターアパレル3商品の追加予約販売を実施します。<br />ぜひ、この機会にお買い求めください。</p><p><img alt=\"\" class=\"aligncenter size-full wp-image-345115\" height=\"1080\" src=\"https://assets.fctokyo.co.jp/wp/wp"
     },
     {
       "team": "FC東京",
@@ -164,17 +171,10 @@
       "summary": "<p><img alt=\"\" class=\"alignnone size-full wp-image-333053\" height=\"1707\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/uploads/2026/03/U18syugousyasinn-1-scaled.jpg?x64424\" width=\"2560\" /></p><p><sp"
     },
     {
-      "team": "FC東京",
-      "title": "12月20日(日)“TOKYO SOCIAL COLLABORATION” 第34回ジェネレーター会議の実施ならびに参加者募集のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/345075/",
-      "published": "Tue, 08 Dec 2026 09:00:00 +0000",
-      "summary": "<p><span style=\"font-weight: 400;\">12月20日(日)調布市下石原にある TSOビルにて、「TOKYO SOCIAL COLLABORATION ジェネレーター会議」を開催いたします。</span><span style=\"font-weight: 400;\">TOKYO SOCIAL COLLABORATIONはFC東京のソーシャルステートメントに基づき、より良"
-    },
-    {
       "team": "ガンバ大阪",
-      "title": "26.12.8［インフォメーション］12/9（水）天皇杯 JFA 第106回全日本サッカー選手権大会 ラウンド16 浦和戦 試合情報",
-      "link": "https://www.gamba-osaka.net/news/index/no/21434/c/0/year/2026/month/12/",
-      "published": "26.12.8［インフォメーション］",
+      "title": "26.12.8［チーム］［プレビュー］浦和相手に天皇杯準々決勝への切符は譲らない。開幕戦とは違うガンバを見せつける。",
+      "link": "https://www.gamba-osaka.net/news/index/no/21441/c/0/year/2026/month/12/",
+      "published": "26.12.8［チーム］",
       "summary": ""
     },
     {
@@ -221,8 +221,8 @@
     },
     {
       "team": "サンフレッチェ広島",
-      "title": "広島への感謝をカタチに、様々な「縁」を「ひとつの紫」でつなぐ祭典 2027年2月〜4月『廣島紫縁祭（ひろしましえんさい）』初開催決定！2026.12.08イベント・グルメ",
-      "link": "https://www.sanfrecce.co.jp/news/event/13116",
+      "title": "【皇后杯準々決勝】12/13（日）vs. アルビレックス新潟レディース ご観戦のお知らせ2026.12.08レジーナ",
+      "link": "https://www.sanfrecce.co.jp/news/regina/13135",
       "published": "2026.12.08",
       "summary": ""
     }
@@ -299,5 +299,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-08T07:00:38.474924"
+  "updated_at": "2026-12-08T13:53:29.000141"
 }
