@@ -23,14 +23,14 @@
     },
     {
       "team": "ヤクルト",
-      "title": "NEWOfficial Net Shop限定 20,000円福袋の販売についてグッズ2026.12.11",
+      "title": "Official Net Shop限定 20,000円福袋の販売についてグッズ2026.12.11",
       "link": "https://www.yakult-swallows.co.jp/news/detail/32783",
       "published": "2026.12.11",
       "summary": ""
     },
     {
       "team": "ヤクルト",
-      "title": "NEW【ファンクラブ】世界に1枚！“来季への想い”が詰まった選手直筆サイン色紙が当たる入会キャンペーン開催！CREW2026.12.11",
+      "title": "【ファンクラブ】世界に1枚！“来季への想い”が詰まった選手直筆サイン色紙が当たる入会キャンペーン開催！CREW2026.12.11",
       "link": "https://www.yakult-swallows.co.jp/news/detail/32779",
       "published": "2026.12.11",
       "summary": ""
@@ -93,15 +93,15 @@
     },
     {
       "team": "オリックス",
-      "title": "チーム2026/12/12 (土)NEW!入江大樹選手 獲得のお知らせ",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600817009.html",
+      "title": "チーム2026/12/12 (土)NEW!仲地礼亜投手 入団会見レポート",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600818017.html",
       "published": "2026/12/12 (土)NEW!",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "チーム2026/12/12 (土)NEW!入江大樹選手 獲得のお知らせ",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600817009.html",
+      "title": "チーム2026/12/12 (土)NEW!仲地礼亜投手 入団会見レポート",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600818017.html",
       "published": "2026/12/12 (土)NEW!",
       "summary": ""
     }
@@ -109,17 +109,24 @@
   "jleague": [
     {
       "team": "浦和レッズ",
-      "title": "2026.12.12パートナー「POLUS presents 浦和レッズ スペシャルトークショー」に金子拓郎、長沼洋一が参加",
-      "link": "https://www.urawa-reds.co.jp/clubinfo/9030526.html",
+      "title": "2026.12.12チーム「POLUS presents 浦和レッズ スペシャルトークショー」に金子拓郎、長沼洋一が参加",
+      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030610.html",
       "published": "2026.12.12",
       "summary": ""
     },
     {
       "team": "浦和レッズ",
-      "title": "2026.12.12パートナー「POLUS presents 浦和レッズ スペシャルトークショー」に金子拓郎、長沼洋一が参加",
-      "link": "https://www.urawa-reds.co.jp/clubinfo/9030526.html",
+      "title": "2026.12.12チーム「POLUS presents 浦和レッズ スペシャルトークショー」に金子拓郎、長沼洋一が参加",
+      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030610.html",
       "published": "2026.12.12",
       "summary": ""
+    },
+    {
+      "team": "FC東京",
+      "title": "12/13(日)福岡戦 グッズ売店出店のお知らせ",
+      "link": "https://www.fctokyo.co.jp/news/details/345251/",
+      "published": "Sat, 12 Dec 2026 13:00:00 +0000",
+      "summary": "<p><span style=\"font-weight: 400;\">12月13日(日)2026/27シーズン明治安田Ｊ１リーグ 第19節 vsアビスパ福岡(15:00キックオフ/ベスト電器スタジアム)にて、FC東京グッズを販売いたします。</span><span style=\"font-weight: 400;\"><br /></span><span style=\"font-weight: 40"
     },
     {
       "team": "FC東京",
@@ -144,13 +151,6 @@
     },
     {
       "team": "FC東京",
-      "title": "田中遥大選手 U-18日本代表選出のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/345228/",
-      "published": "Fri, 11 Dec 2026 13:00:00 +0000",
-      "summary": "<p>FC東京U-18所属の田中遥大選手が、12月に静岡で開催される『2026 SBSカップ 国際ユースサッカー』に臨むU-18日本代表に選出されましたので、お知らせします。</p><h2>選出選手</h2><p><img alt=\"\" class=\"aligncenter size-full wp-image-345229\" height=\"1024\" src=\"https://assets.f"
-    },
-    {
-      "team": "FC東京",
       "title": "【12/11追記】2026/27 明治安田Ｊ１リーグ 試合日程発表",
       "link": "https://www.fctokyo.co.jp/news/details/336594/",
       "published": "Fri, 11 Dec 2026 13:00:00 +0000",
@@ -169,6 +169,13 @@
       "link": "https://www.vissel-kobe.co.jp/news/article/27347.html",
       "published": "2026/12/11",
       "summary": ""
+    },
+    {
+      "team": "名古屋グランパス",
+      "title": "クラブグランパス「チアグラ来店イベント」実施のお知らせ",
+      "link": "https://nagoya-grampus.jp/news/goods/2026/1212post-2873.php",
+      "published": "2026-12-12",
+      "summary": "クラブグランパス「チアグラ来店イベント」実施のお知らせ。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "名古屋グランパス",
@@ -199,16 +206,9 @@
       "summary": "2月・3月開催試合｜チケット販売スケジュールのお知らせ。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
-      "team": "名古屋グランパス",
-      "title": "2026特別シーズン＋2026/27シーズンチケット（個人）｜シーズンチケット2回目決済スケジュール決定のお知らせ",
-      "link": "https://nagoya-grampus.jp/news/ticket/2026/121120262026272-1.php",
-      "published": "2026-12-12",
-      "summary": "2026特別シーズン＋2026/27シーズンチケット（個人）｜シーズンチケット2回目決済スケジュール決定のお知らせ。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
-    },
-    {
       "team": "サンフレッチェ広島",
-      "title": "12/13（日）vs.鹿島 西条の酒蔵「白牡丹」が限定出店！樽生純米生酒＆4種の熱燗「KAN SAKE」を販売！2026.12.12イベント・グルメ",
-      "link": "https://www.sanfrecce.co.jp/news/event/13147",
+      "title": "『2027サンフレッチェ広島 ジュニアユースセレクション』3次セレクション合格者発表のお知らせ2026.12.12育成",
+      "link": "https://www.sanfrecce.co.jp/news/academy/13150",
       "published": "2026.12.12",
       "summary": ""
     }
@@ -285,5 +285,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-12T02:19:38.094973"
+  "updated_at": "2026-12-12T06:23:28.943052"
 }
