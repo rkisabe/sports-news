@@ -37,16 +37,16 @@
     },
     {
       "team": "ソフトバンク",
-      "title": "選手グッズ2026/12/12 (土)NEW!森下暢仁投手が入団会見「九州の方々にプレーする姿を見せられる喜び」",
+      "title": "選手グッズ2026/12/12 (土)森下暢仁投手が入団会見「九州の方々にプレーする姿を見せられる喜び」",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601121131.html",
-      "published": "2026/12/12 (土)NEW!",
+      "published": "2026/12/12 (土)",
       "summary": ""
     },
     {
       "team": "ソフトバンク",
-      "title": "選手グッズ2026/12/12 (土)NEW!森下暢仁投手が入団会見「九州の方々にプレーする姿を見せられる喜び」",
+      "title": "選手グッズ2026/12/12 (土)森下暢仁投手が入団会見「九州の方々にプレーする姿を見せられる喜び」",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601121131.html",
-      "published": "2026/12/12 (土)NEW!",
+      "published": "2026/12/12 (土)",
       "summary": ""
     },
     {
@@ -93,33 +93,40 @@
     },
     {
       "team": "オリックス",
-      "title": "チーム2026/12/12 (土)NEW!仲地礼亜投手 入団会見レポート",
+      "title": "チーム2026/12/12 (土)仲地礼亜投手 入団会見レポート",
       "link": "https://www.buffaloes.co.jp/news/detail/202600818017.html",
-      "published": "2026/12/12 (土)NEW!",
+      "published": "2026/12/12 (土)",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "チーム2026/12/12 (土)NEW!仲地礼亜投手 入団会見レポート",
+      "title": "チーム2026/12/12 (土)仲地礼亜投手 入団会見レポート",
       "link": "https://www.buffaloes.co.jp/news/detail/202600818017.html",
-      "published": "2026/12/12 (土)NEW!",
+      "published": "2026/12/12 (土)",
       "summary": ""
     }
   ],
   "jleague": [
     {
       "team": "浦和レッズ",
-      "title": "2026.12.12チームPICK UP PLAYER｜宮本優太",
-      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030612.html",
-      "published": "2026.12.12",
+      "title": "2026.12.13試合・練習2026/27明治安田J1リーグ 第19節 vs 川崎フロンターレ 試合情報",
+      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030594.html",
+      "published": "2026.12.13",
       "summary": ""
     },
     {
       "team": "浦和レッズ",
-      "title": "2026.12.12チームPICK UP PLAYER｜宮本優太",
-      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030612.html",
-      "published": "2026.12.12",
+      "title": "2026.12.13試合・練習2026/27明治安田J1リーグ 第19節 vs 川崎フロンターレ 試合情報",
+      "link": "https://www.urawa-reds.co.jp/topteamtopics/9030594.html",
+      "published": "2026.12.13",
       "summary": ""
+    },
+    {
+      "team": "FC東京",
+      "title": "【12/12追記】【U-15深川】『高円宮杯 JFA 第38回全日本U-15サッカー選手権大会』について",
+      "link": "https://www.fctokyo.co.jp/news/details/344206/",
+      "published": "Sat, 12 Dec 2026 20:25:37 +0000",
+      "summary": "<p><strong><span style=\"color: #0000ff;\">【12/12追記】<br /></span></strong>1回戦の結果を掲載しました。</p><hr /><p><span style=\"font-weight: 400;\">FC東京U-15深川が出場する『高円宮杯 JFA 第38回全日本U-15サッカー選手権大会』の大会概要および試合日程をお知らせします。<b"
     },
     {
       "team": "FC東京",
@@ -148,13 +155,6 @@
       "link": "https://www.fctokyo.co.jp/news/details/318928/",
       "published": "Fri, 11 Dec 2026 15:20:05 +0000",
       "summary": "<p><img alt=\"\" class=\"alignnone size-full wp-image-337478\" height=\"200\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/uploads/2026/01/tickets-for-overseas.jpg?x64424\" width=\"600\" /></p><p>Thank you "
-    },
-    {
-      "team": "FC東京",
-      "title": "田中遥大選手 U-18日本代表選出のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/345228/",
-      "published": "Fri, 11 Dec 2026 13:00:00 +0000",
-      "summary": "<p>FC東京U-18所属の田中遥大選手が、12月に静岡で開催される『2026 SBSカップ 国際ユースサッカー』に臨むU-18日本代表に選出されましたので、お知らせします。</p><h2>選出選手</h2><p><img alt=\"\" class=\"aligncenter size-full wp-image-345229\" height=\"1024\" src=\"https://assets.f"
     },
     {
       "team": "ガンバ大阪",
@@ -285,5 +285,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-12T10:54:16.716091"
+  "updated_at": "2026-12-12T17:39:56.530812"
 }
