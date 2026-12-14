@@ -37,16 +37,16 @@
     },
     {
       "team": "ソフトバンク",
-      "title": "プレスリリース2026/12/14 (月)NEW!背番号の変更について",
+      "title": "プレスリリース2026/12/14 (月)背番号の変更について",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601122206.html",
-      "published": "2026/12/14 (月)NEW!",
+      "published": "2026/12/14 (月)",
       "summary": ""
     },
     {
       "team": "ソフトバンク",
-      "title": "プレスリリース2026/12/14 (月)NEW!背番号の変更について",
+      "title": "プレスリリース2026/12/14 (月)背番号の変更について",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601122206.html",
-      "published": "2026/12/14 (月)NEW!",
+      "published": "2026/12/14 (月)",
       "summary": ""
     },
     {
@@ -93,16 +93,16 @@
     },
     {
       "team": "オリックス",
-      "title": "BPB DXBsGravityBsGirlsBsGuys2026/12/14 (月)NEW!【BPB DX】BsGブログ『【RYUTO】いよいよラストのブログが回ってきましたね～』公開！",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600818212.html",
-      "published": "2026/12/14 (月)NEW!",
+      "title": "BPB DX2026/12/14 (月)【BPB DX】動画『2027年度新入団選手の自己紹介』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600818302.html",
+      "published": "2026/12/14 (月)",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "BPB DXBsGravityBsGirlsBsGuys2026/12/14 (月)NEW!【BPB DX】BsGブログ『【RYUTO】いよいよラストのブログが回ってきましたね～』公開！",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600818212.html",
-      "published": "2026/12/14 (月)NEW!",
+      "title": "BPB DX2026/12/14 (月)【BPB DX】動画『2027年度新入団選手の自己紹介』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600818302.html",
+      "published": "2026/12/14 (月)",
       "summary": ""
     }
   ],
@@ -137,17 +137,17 @@
     },
     {
       "team": "FC東京",
-      "title": "本間至恩選手の負傷について",
-      "link": "https://www.fctokyo.co.jp/news/details/345309/",
-      "published": "Sun, 13 Dec 2026 20:00:00 +0000",
-      "summary": "<p>12月4日(金)2026/27明治安田Ｊ１リーグ 第18節 川崎フロンターレ戦にて負傷した本間至恩選手が、チームドクターの診察を受けましたので、下記の通りお知らせいたします。</p><h2>傷病名</h2><p>右ハムストリング肉離れ</p>"
-    },
-    {
-      "team": "FC東京",
       "title": "後藤亘選手の負傷について",
       "link": "https://www.fctokyo.co.jp/news/details/345311/",
       "published": "Sun, 13 Dec 2026 20:00:00 +0000",
       "summary": "<p>12月6日(日)2026/27 U-21 Ｊリーグ 交流戦ラウンド第4節 U-21 ファジアーノ岡山戦にて負傷した後藤亘選手が、チームドクターの診察を受けましたので、下記の通りお知らせいたします。</p><h2>傷病名</h2><p>右大腿直筋肉離れ</p>"
+    },
+    {
+      "team": "FC東京",
+      "title": "本間至恩選手の負傷について",
+      "link": "https://www.fctokyo.co.jp/news/details/345309/",
+      "published": "Sun, 13 Dec 2026 20:00:00 +0000",
+      "summary": "<p>12月4日(金)2026/27明治安田Ｊ１リーグ 第18節 川崎フロンターレ戦にて負傷した本間至恩選手が、チームドクターの診察を受けましたので、下記の通りお知らせいたします。</p><h2>傷病名</h2><p>右ハムストリング肉離れ</p>"
     },
     {
       "team": "FC東京",
@@ -257,5 +257,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-14T09:24:19.798387"
+  "updated_at": "2026-12-14T18:23:36.880456"
 }
