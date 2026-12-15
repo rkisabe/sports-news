@@ -37,16 +37,16 @@
     },
     {
       "team": "ソフトバンク",
-      "title": "ファームクラブホークスタカポイント2026/12/15 (火)NEW!【ホークス筑後ファンクラブ】新入団選手応援キャンペーン",
+      "title": "ファームクラブホークスタカポイント2026/12/15 (火)【ホークス筑後ファンクラブ】新入団選手応援キャンペーン",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601119279.html",
-      "published": "2026/12/15 (火)NEW!",
+      "published": "2026/12/15 (火)",
       "summary": ""
     },
     {
       "team": "ソフトバンク",
-      "title": "ファームクラブホークスタカポイント2026/12/15 (火)NEW!【ホークス筑後ファンクラブ】新入団選手応援キャンペーン",
+      "title": "ファームクラブホークスタカポイント2026/12/15 (火)【ホークス筑後ファンクラブ】新入団選手応援キャンペーン",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601119279.html",
-      "published": "2026/12/15 (火)NEW!",
+      "published": "2026/12/15 (火)",
       "summary": ""
     },
     {
@@ -93,16 +93,16 @@
     },
     {
       "team": "オリックス",
-      "title": "スポンサー2026/12/15 (火)NEW!2027シーズン　パートナー企業募集中！",
+      "title": "スポンサー2026/12/15 (火)2027シーズン　パートナー企業募集中！",
       "link": "https://www.buffaloes.co.jp/news/detail/202600818615.html",
-      "published": "2026/12/15 (火)NEW!",
+      "published": "2026/12/15 (火)",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "スポンサー2026/12/15 (火)NEW!2027シーズン　パートナー企業募集中！",
+      "title": "スポンサー2026/12/15 (火)2027シーズン　パートナー企業募集中！",
       "link": "https://www.buffaloes.co.jp/news/detail/202600818615.html",
-      "published": "2026/12/15 (火)NEW!",
+      "published": "2026/12/15 (火)",
       "summary": ""
     }
   ],
@@ -130,13 +130,6 @@
     },
     {
       "team": "FC東京",
-      "title": "【12/15追記】12/19(土) U-21名古屋戦 ホームゲーム開催概要について",
-      "link": "https://www.fctokyo.co.jp/news/details/344996/",
-      "published": "Tue, 15 Dec 2026 17:00:00 +0000",
-      "summary": "<p><span style=\"color: #ff0000;\">【12/15更新】飲食情報について、決定しました。</span></p><hr /><p><img alt=\"\" class=\"aligncenter size-large wp-image-344997\" height=\"576\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/up"
-    },
-    {
-      "team": "FC東京",
       "title": "マルセロ ヒアン選手 Ｊ１リーグ通算100試合出場記念グッズ販売のお知らせ",
       "link": "https://www.fctokyo.co.jp/news/details/345285/",
       "published": "Tue, 15 Dec 2026 17:00:00 +0000",
@@ -148,6 +141,13 @@
       "link": "https://www.fctokyo.co.jp/news/details/345396/",
       "published": "Tue, 15 Dec 2026 17:00:00 +0000",
       "summary": "<p><span style=\"font-weight: 400;\">12月16日(水)17:00よりオフィシャルパートナー SHIPSのスーツを着用した選手グッズをオフィシャルオンラインショップにて受注販売いたします。</span><span style=\"font-weight: 400;\"><br /></span><span style=\"font-weight: 400;\">普段と違った"
+    },
+    {
+      "team": "FC東京",
+      "title": "【12/15追記】12/19(土) U-21名古屋戦 ホームゲーム開催概要について",
+      "link": "https://www.fctokyo.co.jp/news/details/344996/",
+      "published": "Tue, 15 Dec 2026 17:00:00 +0000",
+      "summary": "<p><span style=\"color: #ff0000;\">【12/15更新】飲食情報について、決定しました。</span></p><hr /><p><img alt=\"\" class=\"aligncenter size-large wp-image-344997\" height=\"576\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/up"
     },
     {
       "team": "FC東京",
@@ -257,5 +257,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-15T10:37:20.099313"
+  "updated_at": "2026-12-15T15:18:26.204735"
 }
