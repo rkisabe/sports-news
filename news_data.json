@@ -9,14 +9,21 @@
     },
     {
       "team": "横浜DeNA",
-      "title": "FANCLUB2026/12/16WELCOME BACK TO YOKOHAMA！宗佑磨選手の直筆サイン入りグッズが当たるキャンペーンを実施！",
-      "link": "https://www.baystars.co.jp/news/2026/12/1216_04.php",
+      "title": "TEAM2026/12/162027年シーズン 選手契約について",
+      "link": "https://www.baystars.co.jp/news/2026/12/1216_03.php",
       "published": "2026/12/16",
       "summary": ""
     },
     {
       "team": "ヤクルト",
-      "title": "NEW契約更改についてチーム2026.12.15",
+      "title": "NEWスワレージ交換グッズ「2026年間名場面DVD」交換終了のお知らせCREW2026.12.16",
+      "link": "https://www.yakult-swallows.co.jp/news/detail/32786",
+      "published": "2026.12.16",
+      "summary": ""
+    },
+    {
+      "team": "ヤクルト",
+      "title": "契約更改についてチーム2026.12.15",
       "link": "https://www.yakult-swallows.co.jp/news/detail/32785",
       "published": "2026.12.15",
       "summary": ""
@@ -29,13 +36,6 @@
       "summary": ""
     },
     {
-      "team": "ヤクルト",
-      "title": "【お知らせ】アカデミー事務局 年末年始休業についてアカデミー2026.12.14",
-      "link": "https://www.yakult-swallows.co.jp/news/detail/32781",
-      "published": "2026.12.14",
-      "summary": ""
-    },
-    {
       "team": "ソフトバンク",
       "title": "お知らせ2026/12/16 (水)NEW!暴力団等排除の取り組みについて",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601120870.html",
@@ -51,15 +51,15 @@
     },
     {
       "team": "ロッテ",
-      "title": "チーム2026/12/16 (水)坂倉選手 入団会見",
-      "link": "https://www.marines.co.jp/news/detail/202600950666.html",
+      "title": "その他2026/12/16 (水)都城市への野球用具寄贈について",
+      "link": "https://www.marines.co.jp/news/detail/202600950717.html",
       "published": "2026/12/16 (水)",
       "summary": ""
     },
     {
       "team": "ロッテ",
-      "title": "チーム2026/12/16 (水)坂倉選手 入団会見",
-      "link": "https://www.marines.co.jp/news/detail/202600950666.html",
+      "title": "その他2026/12/16 (水)都城市への野球用具寄贈について",
+      "link": "https://www.marines.co.jp/news/detail/202600950717.html",
       "published": "2026/12/16 (水)",
       "summary": ""
     },
@@ -93,15 +93,15 @@
     },
     {
       "team": "オリックス",
-      "title": "グッズ2026/12/16 (水)NEW!【12月19日（土）発売】「Bs Fan-Festa2026」でのベストショットを切り取ったカンバッジやクリスマスVer.の選手キーホルダーが登場！",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600817343.html",
+      "title": "BPB DX2026/12/16 (水)NEW!【BPB DX】動画『【VLOG②】高知秋季キャンプ2026に潜入｜少しばかりお手伝いも！？』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600819170.html",
       "published": "2026/12/16 (水)NEW!",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "グッズ2026/12/16 (水)NEW!【12月19日（土）発売】「Bs Fan-Festa2026」でのベストショットを切り取ったカンバッジやクリスマスVer.の選手キーホルダーが登場！",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600817343.html",
+      "title": "BPB DX2026/12/16 (水)NEW!【BPB DX】動画『【VLOG②】高知秋季キャンプ2026に潜入｜少しばかりお手伝いも！？』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600819170.html",
       "published": "2026/12/16 (水)NEW!",
       "summary": ""
     }
@@ -130,24 +130,24 @@
     },
     {
       "team": "FC東京",
+      "title": "【12/16更新】12/19(土) U-21名古屋戦 ホームゲーム開催概要について",
+      "link": "https://www.fctokyo.co.jp/news/details/344996/",
+      "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "summary": "<p><span style=\"color: #ff0000;\">【12/16更新】各施設へのアクセス情報を、更新しました。<br /></span><span style=\"color: #ff0000;\">【12/15更新】飲食情報について、決定しました。</span></p><hr /><p><img alt=\"\" class=\"aligncenter size-large wp-image"
+    },
+    {
+      "team": "FC東京",
+      "title": "【U-15むさし】 韓国遠征3日目",
+      "link": "https://www.fctokyo.co.jp/news/details/345466/",
+      "published": "Wed, 16 Dec 2026 16:31:02 +0000",
+      "summary": "<h3>【韓国遠征 3日目】</h3><p><span style=\"font-weight: 400;\">3日目は、午前中に1試合、午後に1試合を予定しております。</span></p><h3>【恒例の朝散歩・体操】</h3><p><span style=\"font-weight: 400;\">朝は恒例の手押し相撲トーナメントやラジオ体操から1日がスタートしました。<br /></span><s"
+    },
+    {
+      "team": "FC東京",
       "title": "【U-18・U-15】12/12(土)、12/13(日)の試合結果について",
       "link": "https://www.fctokyo.co.jp/news/details/345447/",
       "published": "Wed, 16 Dec 2026 10:01:40 +0000",
       "summary": "<p><span style=\"font-weight: 400;\">12月12日(土)、12月13日(日)に開催されたFC東京U-18、FC東京U-15深川の公式戦の試合結果をお知らせいたします。</span></p><p><strong><span style=\"color: #0000ff; font-size: 125%;\">□U−18<br /></span><b>＜高円宮杯 JFA U"
-    },
-    {
-      "team": "FC東京",
-      "title": "『プレーヤーズグッズ オフィシャルスーツVer.』受注販売のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/345396/",
-      "published": "Tue, 15 Dec 2026 17:00:00 +0000",
-      "summary": "<p><span style=\"font-weight: 400;\">12月16日(水)17:00よりオフィシャルパートナー SHIPSのスーツを着用した選手グッズをオフィシャルオンラインショップにて受注販売いたします。</span><span style=\"font-weight: 400;\"><br /></span><span style=\"font-weight: 400;\">普段と違った"
-    },
-    {
-      "team": "FC東京",
-      "title": "【12/15追記】12/19(土) U-21名古屋戦 ホームゲーム開催概要について",
-      "link": "https://www.fctokyo.co.jp/news/details/344996/",
-      "published": "Tue, 15 Dec 2026 17:00:00 +0000",
-      "summary": "<p><span style=\"color: #ff0000;\">【12/15更新】飲食情報について、決定しました。</span></p><hr /><p><img alt=\"\" class=\"aligncenter size-large wp-image-344997\" height=\"576\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/up"
     },
     {
       "team": "FC東京",
@@ -158,10 +158,10 @@
     },
     {
       "team": "FC東京",
-      "title": "【U-15むさし】 韓国遠征2日目",
-      "link": "https://www.fctokyo.co.jp/news/details/345419/",
-      "published": "Tue, 15 Dec 2026 16:52:37 +0000",
-      "summary": "<h3>【韓国遠征 2日目】</h3><p><span style=\"font-weight: 400;\">2日目は、</span><span style=\"font-weight: 400;\">釜山SDHキルチョンFC U15</span><span style=\"font-weight: 400;\">との練習試合を1</span><span style=\"font-weight: 400;\">"
+      "title": "『プレーヤーズグッズ オフィシャルスーツVer.』受注販売のお知らせ",
+      "link": "https://www.fctokyo.co.jp/news/details/345396/",
+      "published": "Tue, 15 Dec 2026 17:00:00 +0000",
+      "summary": "<p><span style=\"font-weight: 400;\">12月16日(水)17:00よりオフィシャルパートナー SHIPSのスーツを着用した選手グッズをオフィシャルオンラインショップにて受注販売いたします。</span><span style=\"font-weight: 400;\"><br /></span><span style=\"font-weight: 400;\">普段と違った"
     },
     {
       "team": "ガンバ大阪",
@@ -176,6 +176,13 @@
       "link": "https://www.vissel-kobe.co.jp/news/article/27258.html",
       "published": "2026/12/16",
       "summary": ""
+    },
+    {
+      "team": "名古屋グランパス",
+      "title": "「鯱の大祭典26/27」「大名古屋展2027」合同記者発表会 事後レポート",
+      "link": "https://nagoya-grampus.jp/news/orcinus/2026/121626272027.php",
+      "published": "2026-12-16",
+      "summary": "「鯱の大祭典26/27」「大名古屋展2027」合同記者発表会 事後レポート。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "名古屋グランパス",
@@ -204,13 +211,6 @@
       "link": "https://nagoya-grampus.jp/news/ticket/2026/1215213fc227310.php",
       "published": "2026-12-16",
       "summary": "「鯱の大祭典プレミアムシート」販売のお知らせ（2/13［土］FC東京戦・2/27［土］浦和戦・3/10［水］長崎戦）。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
-    },
-    {
-      "team": "名古屋グランパス",
-      "title": "2/13（土）FC東京戦・2/27（土）浦和戦・3/10（水）長崎戦｜「鯱の大祭典26/27-冬の陣-」開催概要決定︕",
-      "link": "https://nagoya-grampus.jp/news/pressrelease/2026/1215213fc2273102627--.php",
-      "published": "2026-12-16",
-      "summary": "2/13（土）FC東京戦・2/27（土）浦和戦・3/10（水）長崎戦｜「鯱の大祭典26/27-冬の陣-」開催概要決定︕。ニュースのページです。日本の愛知県名古屋市を本拠地とする、日本プロサッカーリーグ（Jリーグ）加盟のプロサッカークラブ「名古屋グランパス」の公式サイトです。"
     },
     {
       "team": "サンフレッチェ広島",
@@ -257,5 +257,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-16T06:22:05.520185"
+  "updated_at": "2026-12-16T09:27:34.068823"
 }
