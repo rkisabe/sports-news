@@ -37,30 +37,30 @@
     },
     {
       "team": "ソフトバンク",
-      "title": "クラブホークス2026/12/19 (土)NEW!【クラブホークス会員限定】オープン戦新レギュラーユニフォーム着用特典",
+      "title": "クラブホークス2026/12/19 (土)【クラブホークス会員限定】オープン戦新レギュラーユニフォーム着用特典",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601123042.html",
-      "published": "2026/12/19 (土)NEW!",
+      "published": "2026/12/19 (土)",
       "summary": ""
     },
     {
       "team": "ソフトバンク",
-      "title": "クラブホークス2026/12/19 (土)NEW!【クラブホークス会員限定】オープン戦新レギュラーユニフォーム着用特典",
+      "title": "クラブホークス2026/12/19 (土)【クラブホークス会員限定】オープン戦新レギュラーユニフォーム着用特典",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601123042.html",
-      "published": "2026/12/19 (土)NEW!",
+      "published": "2026/12/19 (土)",
       "summary": ""
     },
     {
       "team": "ロッテ",
-      "title": "メディア2026/12/19 (土)NEW!文藝春秋『Sports Graphic Number』12月24日発売号に八木投手のインタビューが掲載",
+      "title": "メディア2026/12/19 (土)文藝春秋『Sports Graphic Number』12月24日発売号に八木投手のインタビューが掲載",
       "link": "https://www.marines.co.jp/news/detail/202600950572.html",
-      "published": "2026/12/19 (土)NEW!",
+      "published": "2026/12/19 (土)",
       "summary": ""
     },
     {
       "team": "ロッテ",
-      "title": "メディア2026/12/19 (土)NEW!文藝春秋『Sports Graphic Number』12月24日発売号に八木投手のインタビューが掲載",
+      "title": "メディア2026/12/19 (土)文藝春秋『Sports Graphic Number』12月24日発売号に八木投手のインタビューが掲載",
       "link": "https://www.marines.co.jp/news/detail/202600950572.html",
-      "published": "2026/12/19 (土)NEW!",
+      "published": "2026/12/19 (土)",
       "summary": ""
     },
     {
@@ -93,16 +93,16 @@
     },
     {
       "team": "オリックス",
-      "title": "チームイベントマスコット2026/12/19 (土)NEW!入山海斗選手が「令和9年大阪市消防出初式」に参加します！",
+      "title": "チームイベントマスコット2026/12/19 (土)入山海斗選手が「令和9年大阪市消防出初式」に参加します！",
       "link": "https://www.buffaloes.co.jp/news/detail/202600819564.html",
-      "published": "2026/12/19 (土)NEW!",
+      "published": "2026/12/19 (土)",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "チームイベントマスコット2026/12/19 (土)NEW!入山海斗選手が「令和9年大阪市消防出初式」に参加します！",
+      "title": "チームイベントマスコット2026/12/19 (土)入山海斗選手が「令和9年大阪市消防出初式」に参加します！",
       "link": "https://www.buffaloes.co.jp/news/detail/202600819564.html",
-      "published": "2026/12/19 (土)NEW!",
+      "published": "2026/12/19 (土)",
       "summary": ""
     }
   ],
@@ -222,6 +222,41 @@
   ],
   "bleague": [
     {
+      "team": "宇都宮ブレックス",
+      "title": "CODE PHANTOM RAG (Relay Attack Guard)",
+      "link": "https://brex.jp/archives/product/code-phantom-rag-relay-attack-guard-2",
+      "published": "Wed, 17 Sep 2025 23:44:00 +0000",
+      "summary": ""
+    },
+    {
+      "team": "宇都宮ブレックス",
+      "title": "CODE PHANTOM CC for BMW/MINI",
+      "link": "https://brex.jp/archives/product/code-phantom-cc-for-bmw-mini",
+      "published": "Wed, 17 Sep 2025 23:43:21 +0000",
+      "summary": ""
+    },
+    {
+      "team": "宇都宮ブレックス",
+      "title": "CODE PHANTOM TV for BMW EVO (iD5/iD6)",
+      "link": "https://brex.jp/archives/product/code-phantom-tv-for-bmw-evo-id5-id6",
+      "published": "Wed, 17 Sep 2025 23:42:46 +0000",
+      "summary": ""
+    },
+    {
+      "team": "宇都宮ブレックス",
+      "title": "CODE PHANTOM TV for AUDI/Volkswagen",
+      "link": "https://brex.jp/archives/product/code-phantom-tv-for-audi-volkswagen",
+      "published": "Wed, 17 Sep 2025 23:42:22 +0000",
+      "summary": ""
+    },
+    {
+      "team": "宇都宮ブレックス",
+      "title": "CODE PHANTOM TV ACTIVE Multi",
+      "link": "https://brex.jp/archives/product/code-phantom-tv-active-multi",
+      "published": "Wed, 17 Sep 2025 23:41:51 +0000",
+      "summary": ""
+    },
+    {
       "team": "名古屋ダイヤモンドドルフィンズ",
       "title": "2025/03/20ありがとうございます",
       "link": "https://www.dolphins.co.jp/2025/03/post_329.html",
@@ -257,5 +292,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-19T14:55:54.651307"
+  "updated_at": "2026-12-19T17:28:30.784033"
 }
