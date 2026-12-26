@@ -37,16 +37,16 @@
     },
     {
       "team": "ソフトバンク",
-      "title": "球団2026/12/26 (土)NEW!【ジュニアトーナメント】ホークスジュニアが逆転勝利！初戦を制し2年ぶりVへ好スタート",
+      "title": "球団2026/12/26 (土)【ジュニアトーナメント】ホークスジュニアが逆転勝利！初戦を制し2年ぶりVへ好スタート",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601128029.html",
-      "published": "2026/12/26 (土)NEW!",
+      "published": "2026/12/26 (土)",
       "summary": ""
     },
     {
       "team": "ソフトバンク",
-      "title": "球団2026/12/26 (土)NEW!【ジュニアトーナメント】ホークスジュニアが逆転勝利！初戦を制し2年ぶりVへ好スタート",
+      "title": "球団2026/12/26 (土)【ジュニアトーナメント】ホークスジュニアが逆転勝利！初戦を制し2年ぶりVへ好スタート",
       "link": "https://www.softbankhawks.co.jp/news/detail/202601128029.html",
-      "published": "2026/12/26 (土)NEW!",
+      "published": "2026/12/26 (土)",
       "summary": ""
     },
     {
@@ -130,6 +130,20 @@
     },
     {
       "team": "FC東京",
+      "title": "【試合結果】FC東京ウィンターカップ2026 supported by株式会社ジーク",
+      "link": "https://www.fctokyo.co.jp/school/report/346002/",
+      "published": "Sun, 27 Dec 2026 00:00:00 +0000",
+      "summary": "<p>2026年12月27日(日)・28日(日)開催のFC東京ウィンターカップ2026 supported by株式会社ジークの試合結果を更新していきます。</p>"
+    },
+    {
+      "team": "FC東京",
+      "title": "【１日目活動報告】FC東京スキルアップウィンターキャンプ2026",
+      "link": "https://www.fctokyo.co.jp/school/report/346004/",
+      "published": "Sat, 26 Dec 2026 11:14:49 +0000",
+      "summary": "<p>いよいよ、FC東京スキルアップウィンターキャンプ2026の出発日を迎えました！！</p><p>今回のキャンプにお子さまを送り出していただいた保護者のみなさま、ありがとうございます。<br />2泊3日の期間で成長して帰ってくるお子さまを楽しみにお待ちください！！</p><p>今朝、新宿から出発したバスは、12時30分頃に現地に到着をしました！<br />到着後はまず、昼食を食べて、キャンプの"
+    },
+    {
+      "team": "FC東京",
       "title": "【12/26追記】『第50回 日本クラブユースサッカー選手権(U-18)大会』について",
       "link": "https://www.fctokyo.co.jp/news/details/344252/",
       "published": "Sat, 26 Dec 2026 15:57:44 +0000",
@@ -148,20 +162,6 @@
       "link": "https://www.fctokyo.co.jp/news/details/345961/",
       "published": "Fri, 25 Dec 2026 10:00:00 +0000",
       "summary": "<p>いつもFC東京オフィシャルショップの『ユーロスポーツ味の素スタジアム店』をご利用いただきありがとうございます。<br />店舗の年末年始の営業についてご案内させていただきます。</p><p><img alt=\"\" class=\"aligncenter wp-image-345962 size-full\" height=\"386\" src=\"https://assets.fctokyo.co."
-    },
-    {
-      "team": "FC東京",
-      "title": "2/20(土)長崎戦 MUFG国立特別演出『TOKYO. BORDERLESS.』実施決定！",
-      "link": "https://www.fctokyo.co.jp/news/details/345649/",
-      "published": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "summary": "<p><img alt=\"\" class=\"aligncenter size-full wp-image-345944\" height=\"1080\" src=\"https://assets.fctokyo.co.jp/wp/wp-content/uploads/2026/12/0171_flag_1223.jpg?x64424\" width=\"1920\" /></p><p>2月20日(土) 202"
-    },
-    {
-      "team": "FC東京",
-      "title": "1/23(土) 『インクルーシブフットボール supported by MIXI』開催および参加者募集のお知らせ",
-      "link": "https://www.fctokyo.co.jp/news/details/345614/",
-      "published": "Wed, 23 Dec 2026 11:00:00 +0000",
-      "summary": "<p><span style=\"font-weight: 400;\">『インクルーシブフットボール supported by MIXI』を2027年1月23日(土)に東京ガス深川グランドで開催いたします。</span></p><p><span style=\"font-weight: 400;\">『インクルーシブフットボール supported by MIXI』とは、年齢、性別、障がいの有無に関係な"
     },
     {
       "team": "ガンバ大阪",
@@ -292,5 +292,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-26T09:20:45.410658"
+  "updated_at": "2026-12-26T15:36:40.864425"
 }
