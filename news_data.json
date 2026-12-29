@@ -51,16 +51,16 @@
     },
     {
       "team": "ロッテ",
-      "title": "その他2026/12/28 (月)【第2弾】ドキュメンタリー映画の入場者特典配布が決定！",
-      "link": "https://www.marines.co.jp/news/detail/202600952177.html",
-      "published": "2026/12/28 (月)",
+      "title": "地域振興2026/12/29 (火)NEW!「NPBジュニアトーナメント KONAMI CUP 2026」マリーンズジュニアが準優勝",
+      "link": "https://www.marines.co.jp/news/detail/202600952398.html",
+      "published": "2026/12/29 (火)NEW!",
       "summary": ""
     },
     {
       "team": "ロッテ",
-      "title": "その他2026/12/28 (月)【第2弾】ドキュメンタリー映画の入場者特典配布が決定！",
-      "link": "https://www.marines.co.jp/news/detail/202600952177.html",
-      "published": "2026/12/28 (月)",
+      "title": "地域振興2026/12/29 (火)NEW!「NPBジュニアトーナメント KONAMI CUP 2026」マリーンズジュニアが準優勝",
+      "link": "https://www.marines.co.jp/news/detail/202600952398.html",
+      "published": "2026/12/29 (火)NEW!",
       "summary": ""
     },
     {
@@ -93,15 +93,15 @@
     },
     {
       "team": "オリックス",
-      "title": "グッズ2026/12/29 (火)NEW!【新春SALE開催！】ベースボールカードや秋冬アパレルなどが30％OFF！",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600820834.html",
+      "title": "BPB DXBsGravityBsGirlsBsGuys2026/12/29 (火)NEW!【BPB DX】動画『【オリリンピック】BsGだるま落とし』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600821480.html",
       "published": "2026/12/29 (火)NEW!",
       "summary": ""
     },
     {
       "team": "オリックス",
-      "title": "グッズ2026/12/29 (火)NEW!【新春SALE開催！】ベースボールカードや秋冬アパレルなどが30％OFF！",
-      "link": "https://www.buffaloes.co.jp/news/detail/202600820834.html",
+      "title": "BPB DXBsGravityBsGirlsBsGuys2026/12/29 (火)NEW!【BPB DX】動画『【オリリンピック】BsGだるま落とし』公開！",
+      "link": "https://www.buffaloes.co.jp/news/detail/202600821480.html",
       "published": "2026/12/29 (火)NEW!",
       "summary": ""
     }
@@ -130,6 +130,13 @@
     },
     {
       "team": "FC東京",
+      "title": "【12/29追記】『第50回 日本クラブユースサッカー選手権(U-18)大会』について",
+      "link": "https://www.fctokyo.co.jp/news/details/344252/",
+      "published": "Tue, 29 Dec 2026 16:43:16 +0000",
+      "summary": "<p><span style=\"color: #0000ff;\">【12/29追記】</span><br /><span style=\"color: #0000ff;\">本日開催された決勝の結果を掲載しました。</span></p><hr /><p>FC東京U-18が出場する「第50回 日本クラブユースサッカー選手権(U-18)大会」について、大会概要および試合日程が決定いたしましたので、下記のと"
+    },
+    {
+      "team": "FC東京",
       "title": "【フットサルスクール生 1・2年生対象】2026年 FC東京フットサル交流戦",
       "link": "https://www.fctokyo.co.jp/school/report/346234/",
       "published": "Tue, 29 Dec 2026 11:30:00 +0000",
@@ -148,13 +155,6 @@
       "link": "https://www.fctokyo.co.jp/news/details/344609/",
       "published": "Mon, 28 Dec 2026 11:59:23 +0000",
       "summary": "<p><span style=\"font-weight: 400;\">2月20日(土) 2026/27明治安田Ｊ１リーグ第22節 vs V・ファーレン長崎 (15:00キックオフ/ＭＵＦＧスタジアム(国立競技場))</span><span style=\"font-weight: 400;\">において企画チケットを販売いたします。<br /></span><span style=\"font-weig"
-    },
-    {
-      "team": "FC東京",
-      "title": "【フットサルスクール生 3・4年生対象】2026年 FC東京フットサル交流戦",
-      "link": "https://www.fctokyo.co.jp/school/report/346129/",
-      "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "summary": "<p>2026年12月27日(日)、FC東京フットサルスクールに在籍する小学3・4年生を対象とした「FC東京フットサル交流戦」を開催しました！<br />本イベントは、地域のサッカーチームやフットサルチーム、スクールをお招きし、全8チームで優勝を競い合う恒例の交流戦です。<br />当日は気持ちの良い晴天に恵まれ、青空の下、ピッチ上ではどの試合も息をのむような熱戦が繰り広げられました。<br />"
     },
     {
       "team": "FC東京",
@@ -292,5 +292,5 @@
       "summary": ""
     }
   ],
-  "updated_at": "2026-12-29T03:31:55.776041"
+  "updated_at": "2026-12-29T10:22:04.908122"
 }
